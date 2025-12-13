@@ -14,15 +14,9 @@ builder.Services.AddDbContext<AuthDbContext>(options =>
 );
 
 
-
-
-
-
 builder.Services.AddIdentity<IdentityUser, IdentityRole>(options => options.SignIn.RequireConfirmedAccount = true)
     .AddEntityFrameworkStores<AuthDbContext>()
     .AddApiEndpoints();
-
-
 
 
 
