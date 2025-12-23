@@ -48,3 +48,8 @@ app.MapIdentityApi<IdentityUser>();
 app.MapControllers();
 
 app.Run();
+
+
+// AGREGA ESTO TEMPORALMENTE
+Console.WriteLine(">>> ConnectionString Default:");
+Console.WriteLine(builder.Configuration.GetConnectionString("Default"));
